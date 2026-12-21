@@ -1,4 +1,5 @@
 import Image from "next/image";
+import BrandPreloader from "./components/brand-preloader";
 
 const Arrow = () => <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" /></svg>;
 const Check = () => <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6" /></svg>;
@@ -31,6 +32,7 @@ function Label({ children }: { children: React.ReactNode }) {
 export default function HomePage() {
   return (
     <main>
+      <BrandPreloader />
       <header className="site-header">
         <div className="nav-wrap">
           <a className="brand" href="#top" aria-label="Mudra home"><Image src="/images/branding/logo.png" alt="Mudra — CRM + Analytics + Innovation" width={520} height={174} priority /></a>
