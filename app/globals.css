@@ -73,3 +73,14 @@
  .faq-list summary{font-size:13px}
  .footer-brand img{width:180px;height:58px}
 }
+
+/* Minimal branded opening screen */
+.brand-preloader{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:#fff;animation:preloader-exit .42s ease 1.08s forwards}
+.preloader-content{display:flex;flex-direction:column;align-items:center;gap:26px;animation:preloader-arrive .65s cubic-bezier(.2,.75,.25,1) both}
+.preloader-content img{display:block;width:min(260px,58vw);height:auto;max-height:110px;object-fit:contain}
+.preloader-track{width:92px;height:2px;background:#e9edf4;overflow:hidden;border-radius:10px}
+.preloader-track i{display:block;width:42%;height:100%;background:#1459d9;border-radius:10px;animation:preloader-progress .9s ease-in-out infinite}
+@keyframes preloader-arrive{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes preloader-progress{from{transform:translateX(-110%)}to{transform:translateX(250%)}}
+@keyframes preloader-exit{to{opacity:0;visibility:hidden;pointer-events:none}}
+@media(prefers-reduced-motion:reduce){.brand-preloader,.preloader-content,.preloader-track i{animation:none}.brand-preloader{display:none}}
