@@ -41,7 +41,7 @@ const markup = `
 <a class="py-1.5 font-label text-label-lg text-light-on-surface" href="#why-mudra">Resources</a>
 <a class="py-1.5 font-label text-label-lg text-light-on-surface" href="#team">About Us</a>
 <div class="pt-3 border-t border-light-outline-variant flex items-center gap-3">
-<a class="font-label text-label-lg text-light-on-surface-variant" href="#demo-form">Login</a>
+<a class="font-label text-label-lg text-light-on-surface-variant" href="https://admin.mudracrm.in/">Login</a>
 <a class="ml-auto px-4 py-2 rounded-DEFAULT bg-light-primary text-light-on-primary font-label text-label-lg" href="#demo-form">Book a Demo</a>
 </div>
 </nav>
