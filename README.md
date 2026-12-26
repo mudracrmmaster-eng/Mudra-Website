@@ -32,6 +32,6 @@ npm run deploy
 - Homepage is based on the supplied Stitch export and design-system reference.
 - Official Mudra logo and supplied leadership portraits are stored in `public/images`.
 - Team: Sanskar Awasthi — Founder; Shambhavi Srivastava — CEO; Arya Agarwal — CTO.
-- The demo form currently provides front-end acknowledgement only. Enquiries are **not persisted** yet. Connect a protected server endpoint and isolated marketing database before public lead capture.
+- The enquiry form emails submissions through Web3Forms (`app/lib/enquiry.ts`). Nothing is stored in a database.
 - Never expose Supabase service-role credentials in browser code.
 - Production deployment and DNS are intentionally not configured by this repository commit.

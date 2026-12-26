@@ -249,3 +249,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #7d
  .footer-links{gap:32px 44px;flex-wrap:wrap}.footer-links a{padding:3px 0}
  .footer-bottom{font-size:12px}
 }
+
+/* Enquiry form states */
+.form-trap{display:none}
+.lead-submit:disabled{opacity:.7;cursor:progress}
+.form-note-error{background:#fff3f1;border-color:#f3cdc6;color:#8a2c1c}
+.form-note-error a{font-weight:700;text-decoration:underline}
