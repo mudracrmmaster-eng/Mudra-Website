@@ -1,5 +1,6 @@
 "use client";
 import { FormEvent, useState } from "react";
+import { CONTACT_EMAIL } from "../lib/email";
 export default function LeadCaptureForm(){
  const [submitted,setSubmitted]=useState(false);
  function handleSubmit(event:FormEvent<HTMLFormElement>){event.preventDefault();setSubmitted(true);}
@@ -13,6 +14,6 @@ export default function LeadCaptureForm(){
  <label className="lead-full">Industry<select name="industry" defaultValue=""><option value="" disabled>Select your industry</option><option>Real Estate</option><option>Education</option><option>General Business</option><option>Other</option></select></label>
  <label className="lead-full">What would you like to explore?<textarea name="requirements" rows={3} placeholder="Tell us briefly about your requirements..." /></label>
  </div><button className="button button-primary lead-submit" type="submit">Submit enquiry <span aria-hidden="true">→</span></button>
- {submitted&&<p className="form-note" role="status">Thanks for your interest. This enquiry form is currently a preview and does not save submissions yet. Please call +91 89572 32831 or email hello@mudracrm.in to reach our team.</p>}
+ {submitted&&<p className="form-note" role="status">Thanks for your interest. This enquiry form is currently a preview and does not save submissions yet. Please call +91 89572 32831 or email {CONTACT_EMAIL} to reach our team.</p>}
  <p className="form-privacy">Your details will be used by the Mudra team to respond to your enquiry.</p></form>;
 }
