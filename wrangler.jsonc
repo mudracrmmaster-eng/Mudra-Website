@@ -14,5 +14,6 @@
       "service": "mudra-website"
     }
   ],
-  "observability": { "enabled": true }
+  "observability": { "enabled": true },
+  "previews": {}
 }
