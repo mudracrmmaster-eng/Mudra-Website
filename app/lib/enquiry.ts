@@ -1,13 +1,12 @@
 // Web3Forms access key for the Mudra website form. It is a public key by design:
 // it can only send submissions to the inbox set for it in Web3Forms.
-export const ENQUIRY_ACCESS_KEY = process.env.NEXT_PUBLIC_WEB3FORMS_ACCESS_KEY ?? "";
+export const ENQUIRY_ACCESS_KEY = "4ea0a800-5630-41bd-abcc-9cc0fc764cc3";
 
 const ENDPOINT = "https://api.web3forms.com/submit";
 const TIMEOUT_MS = 20000;
 
 /** Sends an enquiry by email. Resolves only when the service confirms it was accepted. */
 export async function sendEnquiry(data: FormData): Promise<void> {
-  if (!ENQUIRY_ACCESS_KEY) throw new Error("Enquiry form is not configured");
   const value = (key: string) => String(data.get(key) ?? "").trim();
   const response = await fetch(ENDPOINT, {
     method: "POST",
